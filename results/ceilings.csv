@@ -1,0 +1,4 @@
+,bayes_auc
+genetics only,0.7803217147371777
+clinical only,0.6669619556725972
+genetics + clinical,0.8265215002798768
