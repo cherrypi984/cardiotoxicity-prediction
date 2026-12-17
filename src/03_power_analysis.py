@@ -144,7 +144,7 @@ for n in [250, 500, 1000, 2500, 5000, 10000]:
     df, _, _, _ = simulate(n, np.random.default_rng(1))
     X, yy = df[feats], df["cardiotoxicity"]
     cv = StratifiedKFold(5, shuffle=True, random_state=0)
-    lr = cross_val_score(LogisticRegression(max_iter=2000, C=1.0),
+    lr = cross_val_score(LogisticRegression(max_iter=2000),
                          X, yy, cv=cv, scoring="roc_auc").mean()
     rf = cross_val_score(RandomForestClassifier(n_estimators=300, max_depth=5,
                                                 min_samples_leaf=5,
